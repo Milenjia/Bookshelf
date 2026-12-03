@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Bookshelf</string>
+    <string name="app_title">Task: Bookshelf</string>
+    <string name="hint_title">Book Title</string>
+    <string name="hint_author">Author Name</string>
+    <string name="hint_year">Year Published</string>
+    <string name="text_available">Available</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_update">Update</string>
+    <string name="hint_search">Search by Title...</string>
+    <string name="text_total_books">Total Books: 0</string>
+</resources>
